@@ -1,18 +1,19 @@
 {
-  "name": "mss",
-  "version": "1.0.0",
-  "title": "مكتبة mss للغة APL",
-  "description": "لقطات الشاشة السريعة. كلمات عربية للغة APL تلف حزمة mss.",
-  "entry": "mss_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mss"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mss"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mss"
+ "name": "mss",
+ "version": "1.0.0",
+ "title": "مكتبة mss للغة APL",
+ "description": "لقطات الشاشة السريعة. كلمات عربية للغة APL تلف حزمة mss.",
+ "entry": "mss_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mss"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mss"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mss",
+ "package": "mss"
 }
